@@ -1,0 +1,6 @@
+{
+  "name": "Global Bangladesh Marketplace",
+  "description": "A premier e-commerce platform showcasing authentic Bangladeshi heritage products, artisan crafts, GI goods, electronics, fashion, and seamless MFS payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
